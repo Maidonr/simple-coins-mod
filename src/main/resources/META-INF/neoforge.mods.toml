@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "simplecoins"
+version = "1.0.0"
+displayName = "Simple Coins"
+description = "A simple mod adding copper, silver and gold coins"
+authors = "ausuc"
+package = "com.ausuc.simplecoins"  # 确保这里是你修改后的包名
+
+# 如果需要，可以在这里定义依赖关系
+[[dependencies.simplecoins]]
+    modId = "neoforge"
+    mandatory = true
+    versionRange = "[20.5.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+# Here's another dependency
+[[dependencies.simplecoins]]
+    modId="minecraft"
+    type="required"
+    # This version range declares a minimum of the current minecraft version up to but not including the next major version
+    versionRange="[1.21.10,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.simplecoins]]
+modId = "accessories"
+mandatory = false  # 设为可选依赖
+versionRange = "[1.4,)"  # 根据实际情况调整
+ordering = "AFTER"
+side = "BOTH"

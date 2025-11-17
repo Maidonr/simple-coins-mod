@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ausuc.simplecoins.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "mixins.simplecoins.refmap.json",
+  "mixins": [],
+  "client": [
+    "MerchantMenuMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

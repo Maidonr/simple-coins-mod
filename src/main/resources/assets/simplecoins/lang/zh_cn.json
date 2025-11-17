@@ -1,0 +1,14 @@
+{
+    "itemGroup.simplecoins": "简单硬币",
+    
+    "item.simplecoins.copper_coin": "铜币",
+    "item.simplecoins.silver_coin": "银币",
+    "item.simplecoins.gold_coin": "金币",
+    "item.simplecoins.wallet": "钱袋",
+
+    "item.simplecoins.wallet.tooltip": "包含 %s 枚硬币",
+
+    "message.wallet.insufficient_space": "钱袋空间不足",
+    "message.wallet.partial_insert": "只能放入 %s 个硬币",
+    "message.trade.insufficient_funds": "钱包资金不足，无法完成交易"
+}

@@ -1,0 +1,14 @@
+{
+  "itemGroup.simplecoins": "Simple Coins",
+
+  "item.simplecoins.copper_coin": "Copper Coin",
+  "item.simplecoins.silver_coin": "Silver Coin",
+  "item.simplecoins.gold_coin": "Gold Coin", 
+  "item.simplecoins.wallet": "Wallet",
+  
+  "item.simplecoins.wallet.tooltip": "Contains %s coins",
+  
+  "message.wallet.insufficient_space": "Insufficient wallet space",
+  "message.wallet.partial_insert": "Only %s coins can be inserted",
+  "message.trade.insufficient_funds": "Insufficient funds in the wallet to complete the transaction"
+}

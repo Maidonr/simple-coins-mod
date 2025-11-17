@@ -1,2 +1,28 @@
-# simple-coins-mod
-A lightweight economy mod for Minecraft 1.21.10 NeoForge, adding copper, silver, gold coins and wallet with auto-pickup and trade auto-payment features.
+# Simple Coins Mod
+
+一个为 Minecraft 1.21.10 NeoForge 设计的轻量级经济模组，添加了铜币、银币、金币和钱包系统。
+
+## 功能特性
+
+- 🪙 **三种硬币**: 铜币、银币、金币 (1:10:100 兑换比例)
+- 👛 **智能钱包**: 自动硬币整理和最优面额分配
+- 🔄 **自动拾取**: 自动将拾取的硬币存入钱包
+- 💰 **交易自动付款**: 与村民交易时自动从钱包付款
+- 🎒 **饰品支持**: 兼容 Accessories 模组的腰带槽位
+
+## 开发状态
+
+🚧 **开发中** - 核心功能已完成，交易自动付款功能正在实现
+
+## 技术架构
+
+- **Minecraft**: 1.21.10
+- **Mod Loader**: NeoForge
+- **核心特性**: 
+  - 基于 Bundle 组件的钱包系统
+  - 最优硬币分配算法
+  - Mixin 驱动的交易系统集成
+
+## 许可证
+
+MIT License - 详见 [LICENSE](LICENSE) 文件

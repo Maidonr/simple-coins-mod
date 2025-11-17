@@ -1,0 +1,13 @@
+{
+  "models": {
+    "simplecoins:copper_coin": {
+      "model": "simplecoins:item/copper_coin"
+    },
+    "simplecoins:silver_coin": {
+      "model": "simplecoins:item/silver_coin"
+    },
+    "simplecoins:gold_coin": {
+      "model": "simplecoins:item/gold_coin"
+    }
+  }
+}
